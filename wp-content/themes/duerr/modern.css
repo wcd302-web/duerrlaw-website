@@ -124,3 +124,6 @@ a.tile svg { color:var(--orange); }
 }
 @media (prefers-reduced-motion:reduce) { .contact-bar a:active { transform:none; } }
 @media print { .contact-bar { display:none; } }
+
+/* The phone number stands alone in the header */
+#header #wrapper-right #phone { margin-right:0; }
