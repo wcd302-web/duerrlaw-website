@@ -1040,3 +1040,9 @@ p.google-rating { margin:15px 0 25px; }
 .rating-badge .rating-sub { display:block; font-size:15px; text-decoration:underline; }
 html.mobile #content a.rating-badge, html.mobilep #content a.rating-badge { flex:1 1 100%; }
 .rating-badge .badge-icon { display:block; margin:0 auto; }
+/* Homepage on desktop: less blank space under the photo so the badges show without scrolling */
+@media (min-width:1000px) {
+  body.home .wrapper.style1 { padding-top:10px !important; }
+  body.home #content { padding-top:10px !important; }
+  body.home #content h1 { margin-bottom:14px !important; }
+}
