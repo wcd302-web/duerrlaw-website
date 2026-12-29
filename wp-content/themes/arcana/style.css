@@ -1,0 +1,13 @@
+/**
+* Theme Name: Ahrens Technologies Arcana Base Theme
+* Theme URI: http://html5up.net/
+* Author: n33
+* Author URI: n33.co  
+* @import url("css/style.css");
+*/
+
+aside#sidebar-blog-subscribe form label { display:inline; }
+aside#sidebar-blog-subscribe h4.ws-subscribe-error { display:none; }
+aside#sidebar-blog-subscribe h4.ws-subscribe-error ul li { color:red; }
+
+
