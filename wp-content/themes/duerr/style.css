@@ -1046,3 +1046,22 @@ html.mobile #content a.rating-badge, html.mobilep #content a.rating-badge { flex
   body.home #content { padding-top:10px !important; }
   body.home #content h1 { margin-bottom:14px !important; }
 }
+
+/* Homepage: tap-to-call, practice areas near the top, easier-to-read text */
+#phone a.tel, #footer-copyright a.tel { color:inherit; text-decoration:none; }
+.phone-only { display:none; }
+body.home .practice-links { display:grid; grid-template-columns:repeat(4,244px); justify-content:space-between; gap:16px; margin:0 0 35px; }
+body.home .practice-links a, body.home .practice-links img { display:block; width:100%; height:auto; }
+body.home #content p { font-size:18px; font-weight:400; line-height:1.6; max-width:760px; }
+@media (max-width:1199px) { body.home .practice-links { grid-template-columns:repeat(4,1fr); } }
+@media (max-width:736px) {
+  .wide-only { display:none; }
+  .phone-only { display:inline; }
+  body.home .rating-badges { flex-wrap:nowrap; gap:8px; margin:12px 0 20px; }
+  body.home #content a.rating-badge { flex:1 1 0; min-width:0; padding:10px 4px; }
+  body.home .rating-badge .google-stars { font-size:16px; letter-spacing:1px; line-height:22px; }
+  body.home .rating-badge .badge-icon { width:22px; height:22px; }
+  body.home .rating-badge strong { font-size:15px; }
+  body.home .rating-badge .rating-sub { font-size:13px; }
+  body.home .practice-links { grid-template-columns:1fr 1fr; gap:12px; margin-bottom:28px; }
+}
