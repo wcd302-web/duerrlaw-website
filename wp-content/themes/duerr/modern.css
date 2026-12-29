@@ -104,3 +104,6 @@ a.tile svg { color:var(--orange); }
   #header #wrapper-left { text-align:center; }
   html.narrower #header-logo, html.mobile #header-logo, html.mobilep #header-logo { width:360px; padding:0; }
 }
+
+/* Blog dates */
+#content p.post-date { margin:8px 0 14px; color:#566273; font-size:16px; line-height:1.4; }
