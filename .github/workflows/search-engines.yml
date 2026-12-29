@@ -1,0 +1,20 @@
+name: Tell search engines about changes
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: search-engines-${{ github.sha }}
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - env:
+          OLD: ${{ github.event.before }}
+          NEW: ${{ github.sha }}
+        run: python3 .github/search_update.py notify "$OLD" "$NEW"
