@@ -41,6 +41,7 @@ a.tile, body.home .practice-links a.tile { display:flex; flex-direction:column; 
 a.tile span { font-size:19px; line-height:1.25; font-weight:600; }
 a.tile svg { color:var(--orange); }
 #content a.rating-badge { border-color:var(--line); border-radius:8px; }
+.rating-badges { justify-content:center; }
 .rating-badge strong { font-weight:600; }
 
 /* Blog list */
