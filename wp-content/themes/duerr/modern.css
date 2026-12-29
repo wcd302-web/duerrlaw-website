@@ -109,12 +109,18 @@ a.tile svg { color:var(--orange); }
 /* Blog dates */
 #content p.post-date { margin:8px 0 14px; color:#566273; font-size:16px; line-height:1.4; }
 
-/* Call button: stays in view on every page. A pill in the corner on computers, a full-width bar on phones */
-a.call-btn { position:fixed; right:24px; bottom:24px; z-index:900; display:flex; align-items:center; justify-content:center; gap:10px; padding:15px 24px; background:var(--orange); color:#fff !important; font-size:19px; line-height:1.2; font-weight:600; white-space:nowrap; text-decoration:none !important; border:2px solid #fff; border-radius:999px; box-shadow:0 6px 20px rgba(20,40,75,.28); transition:background-color .15s ease, transform .12s cubic-bezier(.23,1,.32,1); touch-action:manipulation; }
-a.call-btn svg { flex:none; }
-a.call-btn:active { transform:scale(.98); }
-@media (hover:hover) and (pointer:fine) { a.call-btn:hover { background:#ad3e00; } }
+/* Call and email buttons: stay in view on every page. Pills in the corner on computers, a full-width bar on phones */
+.contact-bar { position:fixed; right:24px; bottom:24px; z-index:900; display:flex; gap:10px; }
+.contact-bar a { display:flex; align-items:center; justify-content:center; gap:10px; padding:15px 22px; color:#fff !important; font-size:19px; line-height:1.2; font-weight:600; white-space:nowrap; text-decoration:none !important; border:2px solid #fff; border-radius:999px; box-shadow:0 6px 20px rgba(20,40,75,.28); transition:background-color .15s ease, transform .12s cubic-bezier(.23,1,.32,1); touch-action:manipulation; }
+.contact-bar svg { flex:none; }
+.contact-bar a.call-btn { background:var(--orange); }
+.contact-bar a.email-btn { background:var(--navy); }
+.contact-bar a:active { transform:scale(.98); }
+@media (hover:hover) and (pointer:fine) { .contact-bar a.call-btn:hover { background:#ad3e00; } .contact-bar a.email-btn:hover { background:#01265a; } }
 #footer-copyright { padding-bottom:96px; }
-@media (max-width:736px) { a.call-btn { left:12px; right:12px; bottom:calc(12px + env(safe-area-inset-bottom,0px)); border-radius:10px; } }
-@media (prefers-reduced-motion:reduce) { a.call-btn:active { transform:none; } }
-@media print { a.call-btn { display:none; } }
+@media (max-width:736px) {
+  .contact-bar { left:12px; right:12px; bottom:calc(12px + env(safe-area-inset-bottom,0px)); gap:8px; }
+  .contact-bar a { flex:1 1 auto; gap:7px; padding:15px 8px; font-size:17px; border-radius:10px; }
+}
+@media (prefers-reduced-motion:reduce) { .contact-bar a:active { transform:none; } }
+@media print { .contact-bar { display:none; } }
