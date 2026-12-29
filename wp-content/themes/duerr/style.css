@@ -1032,3 +1032,5 @@ top:0px;
 .google-stars { color:#f5a623; letter-spacing:2px; }
 p.google-rating { margin:15px 0 25px; }
 #content h2.entry-title a { color:inherit; text-decoration:underline; }
+p.google-rating-top { font-size:22px; line-height:1.5; margin:10px 0 25px; }
+p.google-rating-top .google-stars { font-size:28px; vertical-align:-2px; }
