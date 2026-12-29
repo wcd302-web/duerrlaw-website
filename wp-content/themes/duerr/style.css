@@ -1027,3 +1027,8 @@ top:0px;
 
 
 
+
+/* Google rating link */
+.google-stars { color:#f5a623; letter-spacing:2px; }
+p.google-rating { margin:15px 0 25px; }
+#content h2.entry-title a { color:inherit; text-decoration:underline; }
