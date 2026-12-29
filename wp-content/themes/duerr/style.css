@@ -1032,5 +1032,10 @@ top:0px;
 .google-stars { color:#f5a623; letter-spacing:2px; }
 p.google-rating { margin:15px 0 25px; }
 #content h2.entry-title a { color:inherit; text-decoration:underline; }
-p.google-rating-top { font-size:22px; line-height:1.5; margin:10px 0 25px; }
-p.google-rating-top .google-stars { font-size:28px; vertical-align:-2px; }
+.rating-badges { display:flex; flex-wrap:wrap; gap:16px; margin:15px 0 30px; }
+#content a.rating-badge { display:block; min-width:230px; padding:14px 22px; border:1px solid #c9ced6; border-radius:6px; background:#fff; color:#003366; text-align:center; text-decoration:none; line-height:1.4; }
+#content a.rating-badge:hover { border-color:#003366; }
+.rating-badge .google-stars { display:block; font-size:26px; line-height:1.2; }
+.rating-badge strong { display:block; font-size:20px; font-weight:600; }
+.rating-badge .rating-sub { display:block; font-size:15px; text-decoration:underline; }
+html.mobile #content a.rating-badge, html.mobilep #content a.rating-badge { flex:1 1 100%; }
