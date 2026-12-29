@@ -1039,3 +1039,4 @@ p.google-rating { margin:15px 0 25px; }
 .rating-badge strong { display:block; font-size:20px; font-weight:600; }
 .rating-badge .rating-sub { display:block; font-size:15px; text-decoration:underline; }
 html.mobile #content a.rating-badge, html.mobilep #content a.rating-badge { flex:1 1 100%; }
+.rating-badge .badge-icon { display:block; margin:0 auto; }
